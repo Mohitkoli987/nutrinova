@@ -1,0 +1,8 @@
+flask
+torch
+transformers
+pillow
+requests
+werkzeug
+mysql-connector-python
+python-dotenv

@@ -1,0 +1,21 @@
+services:
+  # Web Service
+  - type: web
+    name: nutrinova
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: MYSQL_HOST
+        value: bpgvazf65ciwy0ujyqle-mysql.services.clever-cloud.com
+      - key: MYSQL_USER
+        value: uakamy2ijuhbcbmi
+      - key: MYSQL_DATABASE
+        value: bpgvazf65ciwy0ujyqle
+      - key: MYSQL_PORT
+        value: 3306
+      - key: FLASK_ENV
+        value: production
